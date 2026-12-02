@@ -7,6 +7,12 @@ _Maintainer | Robin Verachtert | robin.verachtert@froomle.com_
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Changes
+* `Netflix` reads user and item ids as `int64` instead of `str`. The ids in the file are numbers.
+  The interaction matrix is unchanged; only the ids in the preprocessor's id mappings change type.
+
 ## [0.4.0] - ![](https://img.shields.io/date/1795089600.svg?label=2026-11-19)
 
 This release modernises RecPack's dependencies and moves to the array-based APIs of numpy and scipy.

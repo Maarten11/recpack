@@ -130,7 +130,7 @@ class Netflix(Dataset):
         self.fetch_dataset()
         df = pd.read_csv(
             self.file_path,
-            dtype={self.USER_IX: str, self.ITEM_IX: str, self.TIMESTAMP_IX: np.int64, self.RATING_IX: int},
+            dtype={self.USER_IX: np.int64, self.ITEM_IX: np.int64, self.TIMESTAMP_IX: np.int64, self.RATING_IX: int},
         )
 
         return df
