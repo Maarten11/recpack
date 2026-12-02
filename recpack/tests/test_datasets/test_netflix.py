@@ -42,6 +42,9 @@ def test__load_dataframe(netflix_dataset):
     assert df[netflix_dataset.USER_IX].nunique() == 6
     # 5 unique items
     assert df[netflix_dataset.ITEM_IX].nunique() == 5
+    # user and item ids are numbers in the file, so they are read as numbers
+    assert df[netflix_dataset.USER_IX].dtype == "int64"
+    assert df[netflix_dataset.ITEM_IX].dtype == "int64"
 
 
 def test_load_interaction_matrix(netflix_dataset):
